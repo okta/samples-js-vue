@@ -39,7 +39,6 @@ export default {
         baseUrl: issuer.split('/oauth2')[0],
         clientId,
         redirectUri,
-        // eslint-disable-next-line no-undef
         logo,
         i18n: {
           en: {

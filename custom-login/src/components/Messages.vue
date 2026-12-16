@@ -92,15 +92,14 @@ export default {
         }
       )
 
-      const messages = response.data.messages.map((message) => {
-        let index = 1
+      const messages = response.data.messages.map((message, index) => {
         const date = new Date(message.date)
         const day = date.toLocaleDateString()
         const time = date.toLocaleTimeString()
         return {
           date: `${day} ${time}`,
           text: message.text,
-          index: index++
+          index: index + 1
         }
       })
       this.messages = messages

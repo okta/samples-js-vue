@@ -4,12 +4,13 @@
 
 This example shows you how to use the [Okta Vue Library][] to log in a user to a Vue application.  The login is achieved with the [Okta Sign In Widget][], which gives you more control to customize the login experience within your app.
 
-This example is built with the [Vue CLI][].
+This example is built with [Vite][].
 
 ## Prerequisites
 
 Before running this sample, you will need the following:
 
+* [Node.js](https://nodejs.org/) 20.19+, 22.13+, or 24+.
 * An Okta Developer Account, you can sign up for one at https://developer.okta.com/signup/.
 * An Okta Application, configured for Singe-Page App (SPA) mode. This is done from the Okta Developer Console and you can find instructions [here][OIDC SPA Setup Instructions].  When following the wizard, use the default properties.  They are designed to work with our sample applications.
 
@@ -51,9 +52,6 @@ Now start the app server:
 npm start
 ```
 
-> **Note:** If you are on a windows machine, you might get an error related to `browserslist`.
-> It is a [known issue](https://github.com/angular/angular-cli/issues/5075) on windows due to one of the dependencies we use. To resolve the issue, search for `browserslist` and `browserslist.cmd` files in your node_modules. Delete the files and start the app server again.
-
 Now navigate to http://localhost:8080 in your browser.
 
 If you see a home page that prompts you to login, then things are working!  Clicking the **Log in** button will render a custom login page component that uses the Okta Sign-In Widget to perform authentication.
@@ -67,7 +65,7 @@ You can login with the same account that you created when signing up for your De
 
 This sample contains the same "Messages" page that is included in the [Okta Hosted Login](/okta-hosted-login) sample, please refer to that sample for instructions on setting up the resource server.
 
-[Vue CLI]: https://github.com/vuejs/vue-cli
+[Vite]: https://vite.dev/
 [PKCE Flow]: https://developer.okta.com/docs/guides/implement-auth-code-pkce
 [Okta Vue Library]: https://github.com/okta/okta-oidc-js/tree/master/packages/okta-vue
 [OIDC SPA Setup Instructions]: https://developer.okta.com/docs/guides/sign-into-spa/vue/before-you-begin
