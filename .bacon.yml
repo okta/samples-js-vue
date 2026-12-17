@@ -5,19 +5,19 @@ test_suites:
       timeout: '10'
       script_name: e2e
       criteria: MERGE
-      queue_name: small
+      queue_name: al2023
     - name: e2e-oie
       script_path: /root/okta/samples-js-vue/scripts
       sort_order: '1'
       timeout: '10'
       script_name: e2e-oie
       criteria: MERGE
-      queue_name: small
+      queue_name: al2023
     - name: synk
       script_path: /root/okta/samples-js-vue/scripts
       script_name: synk
       sort_order: '3'
       timeout: '200'
       criteria: MAINLINE
-      queue_name: small
+      queue_name: al2023
       trigger: AUTO

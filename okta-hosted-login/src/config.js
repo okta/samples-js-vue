@@ -1,6 +1,10 @@
-const { CLIENT_ID, ISSUER, OKTA_TESTING_DISABLEHTTPSCHECK } = process.env
+// Defined in vite.config.js
+const CLIENT_ID = import.meta.env.CLIENT_ID
+const ISSUER = import.meta.env.ISSUER
+const OKTA_TESTING_DISABLEHTTPSCHECK = import.meta.env.OKTA_TESTING_DISABLEHTTPSCHECK
 
-const BASENAME = process.env.NODE_ENV === 'production' ? '/okta-hosted-login' : '';
+// Vite's `base` without the trailing slash: '' in development, '/okta-hosted-login' in production
+const BASENAME = import.meta.env.BASE_URL.replace(/\/$/, '');
 const REDIRECT_URI = `${window.location.origin}${BASENAME}/login/callback`;
 
 export default {

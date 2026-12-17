@@ -1,11 +1,11 @@
-const { CLIENT_ID, ISSUER, OKTA_TESTING_DISABLEHTTPSCHECK, USE_INTERACTION_CODE } = process.env
+// Defined in vite.config.js
+const CLIENT_ID = import.meta.env.CLIENT_ID
+const ISSUER = import.meta.env.ISSUER
+const OKTA_TESTING_DISABLEHTTPSCHECK = import.meta.env.OKTA_TESTING_DISABLEHTTPSCHECK
+const USE_INTERACTION_CODE_FLOW = import.meta.env.USE_INTERACTION_CODE
 
-let USE_INTERACTION_CODE_FLOW = false;
-if (USE_INTERACTION_CODE === 'true') {
-  USE_INTERACTION_CODE_FLOW = true;
-}
-
-const BASENAME = process.env.NODE_ENV === 'production' ? '/custom-login' : '';
+// Vite's `base` without the trailing slash: '' in development, '/custom-login' in production
+const BASENAME = import.meta.env.BASE_URL.replace(/\/$/, '');
 const REDIRECT_URI = `${window.location.origin}${BASENAME}/login/callback`;
 
 export default {

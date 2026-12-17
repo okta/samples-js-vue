@@ -89,15 +89,14 @@ onMounted(async () => {
       }
     )
 
-    messages.value = response.data.messages.map((message) => {
-      let index = 1
+    messages.value = response.data.messages.map((message, index) => {
       const date = new Date(message.date)
       const day = date.toLocaleDateString()
       const time = date.toLocaleTimeString()
       return {
         date: `${day} ${time}`,
         text: message.text,
-        index: index++
+        index: index + 1
       }
     })
   } catch (e) {
